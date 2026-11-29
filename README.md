@@ -72,22 +72,6 @@ and understanding how they work."</i>
   <img src="https://skillicons.dev/icons?i=linux,kali,python,bash,git,github,docker&perline=7"/>
 </p>
 
-### 🔐 Areas I'm Exploring
-
-* 🔎 Web Application Security
-* 🧪 Ethical Hacking & Penetration Testing
-* 🌐 Network Security
-* 🐞 Vulnerability Discovery
-* 🔥 OWASP Top 10
-* 🧰 Burp Suite
-* 🖥️ Linux & Kali Linux
-* 🎯 Capture The Flag (CTF)
-* 📊 SOC & Security Fundamentals
-* 🧩 Hack The Box
-* 🌐 PortSwigger Web Security Academy
-
----
-
 ## 💻 Tech Stack
 
 ### 🐍 Programming
@@ -108,32 +92,11 @@ and understanding how they work."</i>
   <img src="https://skillicons.dev/icons?i=nodejs,express,firebase,mongodb,mysql,postgres,supabase&perline=7"/>
 </p>
 
-### 🤖 AI & Machine Learning
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,tensorflow,pytorch,opencv&perline=7"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikit-learn&logoColor=white"/>
-</p>
 
 ### ☁️ Tools & Platforms
 
 <p align="center">
   <img src="https://skillicons.dev/icons?i=git,github,vscode,windows,linux,docker,postman,npm,vercel&perline=9"/>
-</p>
-
-### 🎨 Design & Creative
-
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=figma,ps&perline=6"/>
-</p>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Canva-00C4CC?style=for-the-badge&logo=canva&logoColor=white"/>
 </p>
 
 ## 📚 Currently Learning
